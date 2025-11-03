@@ -1,0 +1,12 @@
+test_flask_and_requests_integration (test_demo.DependencyStackTests.test_flask_and_requests_integration) ... 127.0.0.1 - - [31/Oct/2025 13:12:58] "GET /health HTTP/1.1" 200 -
+ok
+test_numpy_and_pandas_pipeline (test_demo.DependencyStackTests.test_numpy_and_pandas_pipeline) ... ok
+test_scikit_learn_training (test_demo.DependencyStackTests.test_scikit_learn_training) ... E:\Bug Bash\10_31\GPT-5-Codex\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:455: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.
+  opt_res = optimize.minimize(
+ok
+test_sqlalchemy_inserts_and_queries (test_demo.DependencyStackTests.test_sqlalchemy_inserts_and_queries) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.210s
+
+OK
